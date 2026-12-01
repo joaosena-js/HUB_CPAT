@@ -1,5 +1,21 @@
 # Hub Patrimonial: entrega
 
+## Versão 8.2: caixas de situação documental dos veículos
+
+A chefia observou que "Regularizados", nas caixas de resumo da tela Veículos, dava a entender que o processo do veículo já tinha sido finalizado, quando o termo trata só da documentação. Os nomes das caixas foram mantidos e o texto passou a deixar isso explícito:
+
+| Onde | Antes | Agora |
+|---|---|---|
+| Rótulo da caixa | Regularizados | Regularizados* |
+| Linha de baixo das caixas Regularizados, Em regularização e Não regularizados | no depósito | situação documental |
+| Abaixo das caixas (nova nota) | (não havia) | *Regularizados: sem pendência documental no DBM conforme exigido na IN 01/2022. As caixas Regularizados, Em regularização e Não regularizados mostram apenas a situação documental dos veículos no depósito, e não o andamento do processo. |
+
+Quando há veículos sem situação informada, a caixa Não regularizados continua mostrando "N sem situação informada". Contagens, regra de cálculo da v7.9 e cliques que abrem a lista filtrada não mudaram.
+
+Arquivos alterados: `js/veiculos.js` (textos das caixas e nota), `index.html` (espaçamento da nota, classe `.nt.vsd`) e `js/base.js` (versão 8.2 no menu). Não há migração de banco. O manual não cita essas caixas, então não precisou de ajuste.
+
+**Como testar:** abra Gestão de Veículos > Veículos, confira o asterisco em "Regularizados*", a linha "situação documental" nas três caixas e a nota logo abaixo delas, no tema claro, no escuro e no celular. A versão no menu lateral deve mostrar "Versão 8.2".
+
 ## Versão 8.1: nova redação dos títulos do Dashboard
 
 A chefia pediu nova redação para os três títulos ajustados na versão 8.0. Só o texto exibido mudou; filtros, contagens e cliques continuam iguais.
