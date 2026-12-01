@@ -1,5 +1,19 @@
 # Hub Patrimonial: entrega
 
+## Versão 8.0: novos títulos dos quadros do Dashboard
+
+A pedido da chefia, três títulos de quadros do Dashboard foram renomeados. Só o texto exibido mudou; filtros, contagens e cliques continuam iguais.
+
+| Antes | Agora |
+|---|---|
+| Em aguardo por prazo | "Aguardando" por Prazo |
+| Em aguardo por tipo | "Aguardando" por Tipo |
+| Interessados com mais processos em aguardo | Interessados com mais processos "em aguardo" |
+
+Arquivos alterados: `js/processos.js` (os três títulos) e `js/base.js` (versão 8.0 no menu). Não há migração de banco.
+
+**Como testar:** abra o Dashboard e confira os três títulos com as aspas. A versão abaixo do nome no menu lateral deve mostrar "Versão 8.0".
+
 ## Versão 7.9: situação documental automática pelos documentos
 
 **Regra:** a situação documental do veículo passa a ser preenchida pelo sistema, pela quantidade dos 8 documentos (CRLV, DUT, Relatório do AJURI, Ficha do DETRAN, DNIT, IMMU, PRF e SEFAZ) que o veículo possui na aba Documentos:
