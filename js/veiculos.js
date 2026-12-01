@@ -310,7 +310,7 @@ function veScr() {
         ) +
         `<div class="kp">${kc('car', '', 'No depósito', dep.length, { c: '', h: '', t: v.length + ' cadastrado(s) no total' }, f({ deposito: 'No depósito' }))}${kc('ok', 'g', 'Regularizados*', n('Regularizado'), { c: '', h: '', t: 'situação documental' }, f({ deposito: 'No depósito', doc: 'Regularizado' }))}${kc('clock', 'y', 'Em regularização', n('Em regularização'), { c: '', h: '', t: 'situação documental' }, f({ deposito: 'No depósito', doc: 'Em regularização' }))}${kc('warn', 'r', 'Não regularizados', n('Não regularizado'), { c: '', h: '', t: ni ? ni + ' sem situação informada' : 'situação documental' }, f({ deposito: 'No depósito', doc: 'Não regularizado' }))}${kc('swap', 'v', 'Saíram do depósito em ' + ano, sai, null, f({ deposito: 'Saiu do depósito' }))}</div>` +
         // v8.2: deixa claro que as três caixas tratam só da documentação, não do andamento do processo
-        `<p class="nt vsd">*Regularizados: sem pendência documental no DBM conforme exigido na IN 01/2022. As caixas Regularizados, Em regularização e Não regularizados mostram apenas a situação documental dos veículos no depósito, e não o andamento do processo.</p>` +
+        `<p class="nt vsd">*Regularizados: sem pendência documental no DBM conforme exigido na IN 01/2022.</p>` +
         (VE.length
             ? `<div class="vg">
     <div class="cd"><h3>Destinação dos veículos no depósito</h3>${dep.length ? dn(dest) : '<p class="nt">Nenhum veículo no depósito.</p>'}</div>
