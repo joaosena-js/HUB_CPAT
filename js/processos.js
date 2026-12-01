@@ -193,11 +193,11 @@ function dash() {
     <h3>${ic('chart', 18)} Entradas e conclusões por mês</h3>${mon(v)}</div>
     <div class="g2">
     <div class="cd">
-    <h3>${ic('clock', 18)} "Aguardando" por Prazo</h3>${bars(B.map(b => [b[0], ab.filter(r => r.crit == b[1]).length, b[2]]))}</div>
+    <h3>${ic('clock', 18)} Processos "Aguardando" (por Prazo)</h3>${bars(B.map(b => [b[0], ab.filter(r => r.crit == b[1]).length, b[2]]))}</div>
 <div class="cd">
-    <h3>${ic('list', 18)} "Aguardando" por Tipo</h3>${dn(TIPOS.map((t, i) => [t, ab.filter(r => r.tipo == t).length, tp[i]]))}</div>
+    <h3>${ic('list', 18)} Processos "Aguardando" (por Tipo)</h3>${dn(TIPOS.map((t, i) => [t, ab.filter(r => r.tipo == t).length, tp[i]]))}</div>
     </div>
-<div class="cd"><h3>${ic('bank', 18)} Interessados com mais processos "em aguardo"</h3>${bars(
+<div class="cd"><h3>${ic('bank', 18)} Interessados com mais processos "Aguardando"</h3>${bars(
             Object.entries(
                 ab.reduce((o, r) => {
                     const k = r.orgao || '(não informado)';

@@ -1,5 +1,19 @@
 # Hub Patrimonial: entrega
 
+## Versão 8.1: nova redação dos títulos do Dashboard
+
+A chefia pediu nova redação para os três títulos ajustados na versão 8.0. Só o texto exibido mudou; filtros, contagens e cliques continuam iguais.
+
+| Versão 8.0 | Versão 8.1 |
+|---|---|
+| "Aguardando" por Prazo | Processos "Aguardando" (por Prazo) |
+| "Aguardando" por Tipo | Processos "Aguardando" (por Tipo) |
+| Interessados com mais processos "em aguardo" | Interessados com mais processos "Aguardando" |
+
+Arquivos alterados: `js/processos.js` (os três títulos) e `js/base.js` (versão 8.1 no menu). Não há migração de banco. O manual não cita esses títulos, então não precisou de ajuste.
+
+**Como testar:** abra o Dashboard e confira os três títulos. A versão abaixo do nome no menu lateral deve mostrar "Versão 8.1".
+
 ## Versão 8.0: novos títulos dos quadros do Dashboard
 
 A pedido da chefia, três títulos de quadros do Dashboard foram renomeados. Só o texto exibido mudou; filtros, contagens e cliques continuam iguais.
