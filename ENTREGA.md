@@ -8,7 +8,7 @@ A chefia observou que "Regularizados", nas caixas de resumo da tela Veículos, d
 |---|---|---|
 | Rótulo da caixa | Regularizados | Regularizados* |
 | Linha de baixo das caixas Regularizados, Em regularização e Não regularizados | no depósito | situação documental |
-| Abaixo das caixas (nova nota) | (não havia) | *Regularizados: sem pendência documental no DBM conforme exigido na IN 01/2022. |
+| Abaixo das caixas (nova nota) | (não havia) | *Regularizados: sem pendência documental no DBM conforme exigido na IN 01/2022 |
 
 Quando há veículos sem situação informada, a caixa Não regularizados continua mostrando "N sem situação informada". Contagens, regra de cálculo da v7.9 e cliques que abrem a lista filtrada não mudaram.
 
